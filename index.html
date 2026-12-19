@@ -65,7 +65,43 @@ body,html{margin:0;padding:0;width:100%;height:100%;color:#fff;font-family:'Inte
 .footer-text{background:var(--silver-grad);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:titleShimmer 3s linear infinite;font-size:.7rem;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
 .copy-alert{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,5,15,.95);border:2px solid var(--neon-blue);padding:25px 40px;border-radius:15px;z-index:10000;text-align:center;backdrop-filter:blur(15px);box-shadow:0 0 30px rgba(0,72,255,.4);pointer-events:none;opacity:0;transition:opacity .3s ease}
 .copy-alert.show{opacity:1}.copy-alert h3{margin:0;font-size:1rem;background:var(--silver-grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:titleShimmer 3s linear infinite;font-weight:900;letter-spacing:2px}.copy-alert p{font-size:.6rem;color:#aaa;margin:10px 0 0;letter-spacing:1px}
-@media(max-width:520px){.container{width:86%;height:82vh;padding:15px}.splash-mark{width:76px;height:76px}.splash-mark span{font-size:1.7rem}.splash-caption{letter-spacing:4px}.btn-enter{padding:14px 38px}}
+/* NOVA ESTRUTURA DA GALERIA APÓS ENTRAR */
+.wrapper{width:700vw;height:100vh;align-items:stretch;background:linear-gradient(135deg,rgba(0,5,18,.30),rgba(0,30,70,.12))}
+.page{align-items:center;justify-content:center;padding:28px 3vw;box-sizing:border-box}
+.container{width:min(1180px,94vw);max-width:none;height:min(850px,88vh);padding:26px 30px;background:linear-gradient(145deg,rgba(3,10,25,.88),rgba(0,25,55,.72));border:1px solid rgba(80,150,255,.28);border-radius:22px;box-shadow:0 20px 70px rgba(0,0,0,.45),inset 0 1px rgba(255,255,255,.06);text-align:left;position:relative;overflow:hidden}
+.container:before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,transparent,#0048ff,#9bbcff,transparent);opacity:.9}
+.header-main{justify-content:flex-start;gap:18px;margin:0 0 22px;padding:4px 4px 18px;border-bottom:1px solid rgba(130,170,230,.18)}
+.user-photo{width:72px;height:72px;border-radius:16px;object-fit:cover}
+.main-title{font-size:2rem;letter-spacing:5px}
+.content-scroll{padding:12px 8px 18px;scrollbar-width:thin}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:10px 2px}
+.item{aspect-ratio:auto;min-height:132px;width:100%;border-radius:15px;padding:20px;background:linear-gradient(145deg,rgba(0,72,255,.13),rgba(255,255,255,.025));border:1px solid rgba(110,160,255,.2);align-items:flex-start;justify-content:flex-end;position:relative;overflow:hidden;text-align:left}
+.item:before{content:"";position:absolute;width:110px;height:110px;right:-28px;top:-35px;border:1px solid rgba(80,150,255,.35);border-radius:28px;transform:rotate(35deg);box-shadow:0 0 28px rgba(0,72,255,.12)}
+.item:after{content:"↗";position:absolute;right:18px;bottom:16px;color:#8bbcff;font-size:1.1rem}
+.item strong{font-size:1rem;letter-spacing:2px;z-index:1}
+.item span{font-size:.65rem;color:#aabbd4;letter-spacing:1px;z-index:1}
+.item:hover{transform:translateY(-5px);background:linear-gradient(145deg,rgba(0,72,255,.24),rgba(255,255,255,.04));border-color:#287aff;box-shadow:0 12px 30px rgba(0,72,255,.18)}
+.item-player{min-height:48px!important;height:auto!important;width:auto!important;aspect-ratio:auto!important;margin-top:12px!important;align-items:center;justify-content:center;text-align:center;background:rgba(0,72,255,.12)!important;border:1px solid rgba(90,150,255,.35)!important;border-radius:12px!important}
+#music-player{max-width:520px;margin-top:12px;padding:14px;background:rgba(0,35,80,.5);border-color:rgba(100,160,255,.25)}
+.container>h2{font-size:1.05rem!important;letter-spacing:3px;color:#eaf2ff;padding:4px 2px 18px;margin:2px 0 8px;border-bottom:1px solid rgba(130,170,230,.18)}
+.gif-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:16px;margin:14px 0 24px;justify-items:stretch}
+.gif-card{width:auto;min-width:0;padding:9px;background:rgba(255,255,255,.025);border:1px solid rgba(110,160,255,.16);border-radius:12px;transition:.25s}
+.gif-img-box{width:100%;height:105px;border-radius:8px;background:rgba(0,0,0,.25);border-color:rgba(110,160,255,.18)}
+.gif-card span{font-size:.65rem;color:#c5d6ef;letter-spacing:1px;margin-top:7px}
+.gif-card:hover{border-color:#287aff;background:rgba(0,72,255,.1);transform:translateY(-3px)}
+.pcback-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px;align-items:start;padding:12px 2px}
+.pcback-card{width:100%;max-width:none;padding:10px;background:rgba(255,255,255,.025);border:1px solid rgba(110,160,255,.16);border-radius:14px;box-sizing:border-box;transition:.25s}
+.pcback-img-box{width:100%;height:175px;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.25);border-radius:9px;border-color:rgba(110,160,255,.18)}
+.pcback-img-box img{width:100%;height:100%;object-fit:contain}
+.pcback-card>span{font-size:.7rem;color:#c5d6ef;letter-spacing:1px;display:block;padding:4px}
+.pcback-card:hover{border-color:#287aff;background:rgba(0,72,255,.09);transform:translateY(-3px)}
+.btn-back{margin-top:14px;align-self:flex-start;background:rgba(0,72,255,.12)!important;border:1px solid rgba(120,170,255,.35)!important;-webkit-text-fill-color:#eaf2ff!important;border-radius:10px;padding:10px 22px}
+.marquee-box{margin:20px 0 10px;border-radius:6px;background:rgba(0,72,255,.12)}
+.footer-credits{bottom:7px}
+@media(max-width:760px){.page{padding:16px 3vw}.container{width:94vw;height:86vh;padding:20px 16px}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.item{min-height:112px;padding:15px}.main-title{font-size:1.55rem}.pcback-list{grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:12px}.pcback-img-box{height:135px}.gif-grid{grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:10px}.gif-img-box{height:85px}}
+@media(max-width:420px){.container{padding:17px 12px}.header-main{gap:12px}.user-photo{width:58px;height:58px}.main-title{font-size:1.3rem}.gallery-grid{gap:9px}.item{min-height:100px}.item strong{font-size:.82rem}.pcback-list{grid-template-columns:repeat(2,minmax(0,1fr))}.pcback-img-box{height:110px}}
+@media(max-height:650px){.container{height:84vh;padding-top:16px;padding-bottom:16px}.item{min-height:95px}.header-main{margin-bottom:12px}}
+
 </style>
 </head>
 <body>
@@ -77,31 +113,123 @@ body,html{margin:0;padding:0;width:100%;height:100%;color:#fff;font-family:'Inte
 <div class="page"><div class="container">
 <div class="header-main"><img src="https://i.imgur.com/Z8OtVir.jpeg" class="user-photo"><div style="display:flex;flex-direction:column;align-items:flex-start"><h1 class="main-title">GALERIA</h1><span style="font-size:.6rem;color:#fff;letter-spacing:2px;font-weight:bold;margin-top:-3px;text-shadow:0 0 5px #fff,0 0 10px #fff">ID: 1533393338</span></div></div>
 <div class="content-scroll gallery-grid">
-<div class="item" onclick="navigate(1)"><strong>GIFS</strong><span></span></div><div class="item" onclick="navigate(2)"><strong>FUNDOS</strong><span></span></div><div class="item" onclick="navigate(3)"><strong>PSTYLE GIF</strong><span></span></div><div class="item" onclick="navigate(4)"><strong>PSTYLE ESTÁTICO</strong><span></span></div><div class="item" onclick="navigate(5)"><strong>PCBACK GIF</strong><span></span></div><div class="item" onclick="navigate(6)"><strong>PCBACK ESTÁTICO</strong><span></span></div>
+<div class="item" onclick="navigate(1)"><strong>GIFS</strong><span>ANIMAÇÕES E MODELOS</span></div><div class="item" onclick="navigate(2)"><strong>FUNDOS</strong><span>IMAGENS DE FUNDO</span></div><div class="item" onclick="navigate(3)"><strong>PSTYLE GIF</strong><span>ESTILOS ANIMADOS</span></div><div class="item" onclick="navigate(4)"><strong>PSTYLE ESTÁTICO</strong><span>ESTILOS EM IMAGEM</span></div><div class="item" onclick="navigate(5)"><strong>PCBACK GIF</strong><span>FUNDOS ANIMADOS</span></div><div class="item" onclick="navigate(6)"><strong>PCBACK ESTÁTICO</strong><span>FUNDOS EM IMAGEM</span></div>
 </div>
 <div class="item item-player" style="margin-top:10px;aspect-ratio:auto;width:100%;height:30px" onclick="togglePlayer()"><strong>MUSIC PLAYER</strong></div>
 <div id="music-player"><div class="song-marquee-container"><div id="current-song">---</div></div><button class="p-btn" onclick="prevSong()">❮</button><button class="p-btn" id="play-btn" onclick="playPause()">Pause</button><button class="p-btn" onclick="nextSong()">❯</button><button class="p-btn" id="vol-btn" onclick="toggleVolume()">Vol: 100%</button></div>
 </div></div>
 <div class="page"><div class="container"><h2 style="font-size:.9rem">GALERIA DE GIFS</h2><div class="content-scroll">
 <div class="marquee-box"><div class="marquee-text">Modelos - AfterEffects</div></div><div class="gif-grid">
-<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/kv1EWDW.gif"></div><span>After - 1</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/FIulKIF.gif"></div><span>After - 2</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/qLhMZAE.gif"></div><span>After - 3</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/R9nl6Ch.gif"></div><span>After - 4</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/uCXDGTg.gif"></div><span>After - 5</span></div></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/kv1EWDW.gif"></div><span>After - 1</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/FIulKIF.gif"></div><span>After - 2</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/qLhMZAE.gif"></div><span>After - 3</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/R9nl6Ch.gif"></div><span>After - 4</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/uCXDGTg.gif"></div><span>After - 5</span></div></div>
 <div class="marquee-box"><div class="marquee-text">Modelos - Blufftiler</div></div><div class="gif-grid">
-<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/kv1EWDW.gif"></div><span>Bluff - 1</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/FIulKIF.gif"></div><span>Bluff - 2</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/qLhMZAE.gif"></div><span>Bluff - 3</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/qLhMZAE.gif"></div><span>Bluff - 4</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/qLhMZAE.gif"></div><span>Bluff - 5</span></div></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/kv1EWDW.gif"></div><span>Bluff - 1</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/FIulKIF.gif"></div><span>Bluff - 2</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/qLhMZAE.gif"></div><span>Bluff - 3</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/qLhMZAE.gif"></div><span>Bluff - 4</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/qLhMZAE.gif"></div><span>Bluff - 5</span></div></div>
 <div class="marquee-box"><div class="marquee-text">Modelos - Photoscape</div></div><div class="gif-grid">
-<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/kv1EWDW.gif"></div><span>space - 1</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/FIulKIF.gif"></div><span>Space - 2</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/qLhMZAE.gif"></div><span>Space - 3</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/qLhMZAE.gif"></div><span>Scape - 4</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/qLhMZAE.gif"></div><span>Space - 5</span></div></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/kv1EWDW.gif"></div><span>space - 1</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/FIulKIF.gif"></div><span>Space - 2</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/qLhMZAE.gif"></div><span>Space - 3</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/qLhMZAE.gif"></div><span>Scape - 4</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/qLhMZAE.gif"></div><span>Space - 5</span></div></div>
 <div class="marquee-box"><div class="marquee-text">Modelos - Canva</div></div><div class="gif-grid">
-<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/kv1EWDW.gif"></div><span>Canva - 1</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/FIulKIF.gif"></div><span>Canva - 2</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/FIulKIF.gif"></div><span>Canva - 3</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/FIulKIF.gif"></div><span>Canva - 4</span></div><div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/FIulKIF.gif"></div><span>Canva - 5</span></div></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/kv1EWDW.gif"></div><span>Canva - 1</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/FIulKIF.gif"></div><span>Canva - 2</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/FIulKIF.gif"></div><span>Canva - 3</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/FIulKIF.gif"></div><span>Canva - 4</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="https://i.imgur.com/FIulKIF.gif"></div><span>Canva - 5</span></div></div>
+
+<div class="marquee-box"><div class="marquee-text">ADICIONE MAIS GIFS AQUI</div></div>
+<div class="gif-grid">
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="LINK AQUI"></div><span>GIF - 1</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="LINK AQUI"></div><span>GIF - 2</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="LINK AQUI"></div><span>GIF - 3</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="LINK AQUI"></div><span>GIF - 4</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="LINK AQUI"></div><span>GIF - 5</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="LINK AQUI"></div><span>GIF - 6</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="LINK AQUI"></div><span>GIF - 7</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="LINK AQUI"></div><span>GIF - 8</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="LINK AQUI"></div><span>GIF - 9</span></div>
+<div class="gif-card" onclick="openZoom(this)"><div class="gif-img-box"><img src="LINK AQUI"></div><span>GIF - 10</span></div>
+</div>
 </div><button class="btn-back" onclick="navigate(0)">VOLTAR</button></div></div>
 <div class="page"><div class="container"><h2 style="font-size:.9rem">GALERIA DE PCBACK GIF</h2><div class="content-scroll"><div class="pcback-list">
-<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 1</span></div><div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 2</span></div><div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 3</span></div><div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 4</span></div><div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 5</span></div></div></div><button class="btn-back" onclick="navigate(0)">VOLTAR</button></div></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 1</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 2</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 3</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 4</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 5</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 6</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 7</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 8</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 9</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 10</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 11</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 12</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 13</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 14</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pcback - 15</span></div></div></div><button class="btn-back" onclick="navigate(0)">VOLTAR</button></div></div>
 <div class="page"><div class="container"><h2 style="font-size:.9rem">GALERIA DE PSTYLE GIF</h2><div class="content-scroll"><div class="pcback-list">
-<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle - 1</span></div><div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle - 2</span></div><div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle - 3</span></div><div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle - 4</span></div></div></div><button class="btn-back" onclick="navigate(0)">VOLTAR</button></div></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle - 1</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle - 2</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle - 3</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle - 4</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle GIF - 6</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle GIF - 7</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle GIF - 8</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle GIF - 9</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle GIF - 10</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle GIF - 11</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle GIF - 12</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle GIF - 13</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle GIF - 14</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle GIF - 15</span></div></div></div><button class="btn-back" onclick="navigate(0)">VOLTAR</button></div></div>
 <div class="page"><div class="container"><h2 style="font-size:.9rem">GALERIA DE FUNDOS</h2><div class="content-scroll"><div class="pcback-list">
-<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 1</span></div><div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 2</span></div><div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 1</span></div><div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 2</span></div></div></div><button class="btn-back" onclick="navigate(0)">VOLTAR</button></div></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 1</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 2</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 1</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 2</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 6</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 7</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 8</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 9</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 10</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 11</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 12</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 13</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 14</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Fundo - 15</span></div></div></div><button class="btn-back" onclick="navigate(0)">VOLTAR</button></div></div>
 <div class="page"><div class="container"><h2 style="font-size:.9rem">GALERIA DE PSTYLE ESTÁTICO</h2><div class="content-scroll"><div class="pcback-list">
-<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Estático - 1</span></div><div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Estático - 2</span></div></div></div><button class="btn-back" onclick="navigate(0)">VOLTAR</button></div></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Estático - 1</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Estático - 2</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle Estático - 6</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle Estático - 7</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle Estático - 8</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle Estático - 9</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle Estático - 10</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle Estático - 11</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle Estático - 12</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle Estático - 13</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle Estático - 14</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>Pstyle Estático - 15</span></div></div></div><button class="btn-back" onclick="navigate(0)">VOLTAR</button></div></div>
 <div class="page"><div class="container"><h2 style="font-size:.9rem">GALERIA DE PCBACK ESTÁTICO</h2><div class="content-scroll"><div class="pcback-list">
-<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>PB Estático - 1</span></div><div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>PB Estático - 2</span></div></div></div><button class="btn-back" onclick="navigate(0)">VOLTAR</button></div></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>PB Estático - 1</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>PB Estático - 2</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>PCBack Estático - 6</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>PCBack Estático - 7</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>PCBack Estático - 8</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>PCBack Estático - 9</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>PCBack Estático - 10</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>PCBack Estático - 11</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>PCBack Estático - 12</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>PCBack Estático - 13</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>PCBack Estático - 14</span></div>
+<div class="pcback-card" onclick="openZoom(this)"><div class="pcback-img-box"><img src="LINK AQUI"></div><span>PCBack Estático - 15</span></div></div></div><button class="btn-back" onclick="navigate(0)">VOLTAR</button></div></div>
 </div>
 <div class="footer-credits"><span class="footer-text">Galeria Exclusiva 2026 - By: Designer Tommy (1533393338)</span></div>
 <script>
