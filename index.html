@@ -82,7 +82,7 @@ body,html{margin:0;padding:0;width:100%;height:100%;color:#fff;font-family:'Inte
 .item span{font-size:.65rem;color:#aabbd4;letter-spacing:1px;z-index:1}
 .item:hover{transform:translateY(-5px);background:linear-gradient(145deg,rgba(0,72,255,.24),rgba(255,255,255,.04));border-color:#287aff;box-shadow:0 12px 30px rgba(0,72,255,.18)}
 .item-player{min-height:48px!important;height:auto!important;width:auto!important;aspect-ratio:auto!important;margin-top:12px!important;align-items:center;justify-content:center;text-align:center;background:rgba(0,72,255,.12)!important;border:1px solid rgba(90,150,255,.35)!important;border-radius:12px!important}
-#music-player{max-width:520px;margin-top:12px;padding:14px;background:rgba(0,35,80,.5);border-color:rgba(100,160,255,.25)}
+#music-player{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:100%;max-width:none;margin:0;padding:0;background:transparent;border:0;box-sizing:border-box}.player-controls{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:6px}.song-marquee-container{width:min(100%,520px);margin:0}
 .container>h2{font-size:1.05rem!important;letter-spacing:3px;color:#eaf2ff;padding:4px 2px 18px;margin:2px 0 8px;border-bottom:1px solid rgba(130,170,230,.18)}
 .gif-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:16px;margin:14px 0 24px;justify-items:stretch}
 .gif-card{width:auto;min-width:0;padding:9px;background:rgba(255,255,255,.025);border:1px solid rgba(110,160,255,.16);border-radius:12px;transition:.25s}
@@ -114,8 +114,10 @@ body,html{margin:0;padding:0;width:100%;height:100%;color:#fff;font-family:'Inte
 <div class="content-scroll gallery-grid">
 <div class="item" onclick="navigate(1)"><strong>GIFS</strong><span>ANIMAÇÕES E MODELOS</span></div><div class="item" onclick="navigate(2)"><strong>FUNDOS</strong><span>IMAGENS DE FUNDO</span></div><div class="item" onclick="navigate(3)"><strong>PSTYLE GIF</strong><span>ESTILOS ANIMADOS</span></div><div class="item" onclick="navigate(4)"><strong>PSTYLE ESTÁTICO</strong><span>ESTILOS EM IMAGEM</span></div><div class="item" onclick="navigate(5)"><strong>PCBACK GIF</strong><span>FUNDOS ANIMADOS</span></div><div class="item" onclick="navigate(6)"><strong>PCBACK ESTÁTICO</strong><span>FUNDOS EM IMAGEM</span></div>
 </div>
-<div class="item item-player" style="margin-top:10px;aspect-ratio:auto;width:100%;height:30px" onclick="togglePlayer()"><strong>MUSIC PLAYER</strong></div>
-<div id="music-player"><div class="song-marquee-container"><div id="current-song">---</div></div><button class="p-btn" onclick="prevSong()">❮</button><button class="p-btn" id="play-btn" onclick="playPause()">Pause</button><button class="p-btn" onclick="nextSong()">❯</button><button class="p-btn" id="vol-btn" onclick="toggleVolume()">Vol: 100%</button></div>
+<div class="item item-player" style="margin-top:10px;aspect-ratio:auto;width:100%;height:auto;min-height:112px;cursor:default;display:flex;flex-direction:column;gap:10px;box-sizing:border-box">
+<strong>MUSIC PLAYER</strong>
+<div id="music-player"><div class="song-marquee-container"><div id="current-song">---</div></div><div class="player-controls"><button class="p-btn" onclick="prevSong()">❮</button><button class="p-btn" id="play-btn" onclick="playPause()">Pause</button><button class="p-btn" onclick="nextSong()">❯</button><button class="p-btn" id="vol-btn" onclick="toggleVolume()">Vol: 100%</button></div></div>
+</div>
 </div></div>
 <div class="page"><div class="container"><h2 style="font-size:.9rem">GALERIA DE GIFS</h2><div class="content-scroll">
 <div class="marquee-box"><div class="marquee-text">Modelos - AfterEffects</div></div><div class="gif-grid">
